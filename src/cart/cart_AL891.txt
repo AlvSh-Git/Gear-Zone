@@ -1,0 +1,7 @@
+FO004|Football Adidas ball|src/img/FO004.jpg|1|2025-06-10|2025-06-10|230000.0
+TE003|Tennis Net|src/img/TE003.jpg|1|2025-06-10|2025-06-10|180000.0
+TE004|Tennis Racket Head|src/img/TE004.jpg|1|2025-06-10|2025-06-10|170000.0
+BA002|Badminton Net|src/img/BA002.jpg|1|2025-06-10|2025-06-17|720000.0
+BA002|Badminton Net|src/img/BA002.jpg|1|2025-06-14|2025-06-18|540000.0
+GO002|Golf Bag Titleist|src/img/GO002.jpg|1|2025-06-10|2025-06-10|700000.0
+GE001|Yoga Mat|src/img/GE001.jpg|1|2025-06-10|2025-06-17|300000.0
